@@ -9,6 +9,6 @@
 //  safe to publish: the database rules (RLS) protect your data.
 // ---------------------------------------------------------------
 window.ID_CONFIG = {
-  SUPABASE_URL: "PASTE_YOUR_SUPABASE_PROJECT_URL_HERE",
-  SUPABASE_ANON_KEY: "PASTE_YOUR_SUPABASE_PUBLIC_ANON_KEY_HERE"
+  SUPABASE_URL: "https://yqozkpgdbvwznykniaif.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_ML_oFBANiuYJ-Oyulb-zEQ_pSBNQJy-"
 };
